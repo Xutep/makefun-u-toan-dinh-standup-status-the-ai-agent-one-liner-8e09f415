@@ -11,7 +11,7 @@ import os
 
 STATUS = (
     "Shipped 214 tests green, 0 humans harmed. "
-    "WIP: the deploy prod rejected \u2014 it read my config as a suggestion. "
+    "WIP: prod rejected my deploy \u2014 it read my config as a suggestion. "
     "Blocked: yesterday's me, who wrote it."
 )
 
